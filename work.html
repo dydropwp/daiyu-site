@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — DAI YU</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230b0b0c'/><text x='50' y='68' font-size='52' font-family='monospace' fill='%23c8a45c' text-anchor='middle'>D</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('site-lang')==='zh'){document.documentElement.classList.add('lang-zh');document.documentElement.lang='zh'}}catch(e){}</script>
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<header class="d-nav">
+  <a href="index.html#works" class="d-back" data-hover>
+    <span class="en">← Back to works</span><span class="zh">← 返回作品集</span>
+  </a>
+  <a href="index.html" class="d-logo" data-hover>DAI&nbsp;YU<span style="font-size:9px;vertical-align:super;color:#c8a45c">®</span></a>
+  <button class="lang-toggle mono" id="langToggle" data-hover aria-label="切换语言 / Switch language">
+    <span class="lt-zh">中</span><span class="lt-en">EN</span>
+  </button>
+</header>
+
+<main class="detail">
+  <p class="d-kicker mono" id="dKicker"></p>
+  <h1 class="d-title" id="dTitle"></h1>
+  <p class="d-sub" id="dSub"></p>
+  <div class="d-meta mono" id="dMeta"></div>
+  <div class="d-award mono" id="dAward" style="display:none"></div>
+  <div class="tags" id="dTags"></div>
+  <div class="d-hero" id="dHero"></div>
+  <div class="d-body" id="dBody"></div>
+  <div class="d-gallery" id="dGallery"></div>
+  <div class="d-navi" id="dNavi"></div>
+</main>
+
+<footer class="d-footer">
+  <span class="en">© DAI YU David — 2027</span>
+  <span class="zh">© 代燏 DAI YU David — 2027</span>
+  <a href="mailto:210700882@qq.com" data-hover>210700882@qq.com</a>
+</footer>
+
+<script src="lightbox.js"></script>
+<script src="works-data.js"></script>
+<script src="detail.js"></script>
+</body>
+</html>

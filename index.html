@@ -7,6 +7,7 @@
 <meta name="description" content="Portfolio of DAI Yu (David) — Unity/UE5 game developer and visual designer. Games, interactive installations, cognitive rehabilitation systems and visual design.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230b0b0c'/><text x='50' y='68' font-size='52' font-family='monospace' fill='%23c8a45c' text-anchor='middle'>D</text></svg>">
 <link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem('site-lang')==='zh'){document.documentElement.classList.add('lang-zh');document.documentElement.lang='zh';document.title='戴燏 David — 游戏开发 × 视觉设计'}}catch(e){}</script>
 </head>
 <body>
 
@@ -24,35 +25,59 @@
 <header class="nav" id="nav">
   <a href="#top" class="nav-logo" data-hover>DAI&nbsp;YU<span class="sup">®</span></a>
   <nav class="nav-links">
-    <a href="#works" data-hover>Works<em>作品</em></a>
-    <a href="#experience" data-hover>Experience<em>经历</em></a>
-    <a href="#awards" data-hover>Awards<em>奖项</em></a>
-    <a href="#life" data-hover>Life<em>生活</em></a>
-    <a href="#contact" data-hover>Contact<em>联系</em></a>
+    <a href="#works" data-hover>
+      <span class="en">Works<em>作品</em></span><span class="zh">作品<em>Works</em></span></a>
+    <a href="#experience" data-hover>
+      <span class="en">Experience<em>经历</em></span><span class="zh">经历<em>Experience</em></span></a>
+    <a href="#awards" data-hover>
+      <span class="en">Awards<em>奖项</em></span><span class="zh">奖项<em>Awards</em></span></a>
+    <a href="#life" data-hover>
+      <span class="en">Life<em>生活</em></span><span class="zh">生活<em>Life</em></span></a>
+    <a href="#contact" data-hover>
+      <span class="en">Contact<em>联系</em></span><span class="zh">联系<em>Contact</em></span></a>
   </nav>
-  <div class="nav-meta mono">JINAN → HONG&nbsp;KONG<br>OPEN&nbsp;TO&nbsp;WORK</div>
+  <div class="nav-right">
+    <button class="lang-toggle mono" id="langToggle" data-hover aria-label="切换语言 / Switch language">
+      <span class="lt-zh">中</span><span class="lt-en">EN</span>
+    </button>
+    <div class="nav-meta mono">
+      <span class="en">JINAN → HONG&nbsp;KONG<br>OPEN&nbsp;TO&nbsp;WORK</span>
+      <span class="zh">济南 → 香港<br>寻求工作机会</span>
+    </div>
+  </div>
 </header>
 
 <!-- Hero -->
 <section class="hero" id="top">
   <div class="hero-inner">
-    <p class="hero-kicker mono reveal">// PORTFOLIO 2026 — GAME DEVELOPER × VISUAL DESIGNER</p>
+    <p class="hero-kicker mono reveal">
+      <span class="en">// PORTFOLIO 2027 — GAME DEVELOPER × VISUAL DESIGNER</span>
+      <span class="zh">// 作品集 2027 — 游戏开发 × 视觉设计</span>
+    </p>
     <h1 class="hero-title" aria-label="DAI YU">
       <span class="hero-line"><span class="ch">D</span><span class="ch">A</span><span class="ch">I</span><span class="ch">&nbsp;</span><span class="ch">Y</span><span class="ch">U</span></span>
-      <span class="hero-line hero-line-sub"><span class="ch">D</span><span class="ch">a</span><span class="ch">v</span><span class="ch">i</span><span class="ch">d</span></span>
+      <span class="hero-line hero-line-sub">
+        <span class="en"><span class="ch">D</span><span class="ch">a</span><span class="ch">v</span><span class="ch">i</span><span class="ch">d</span></span>
+        <span class="zh"><span class="ch">代</span><span class="ch">燏</span><span class="ch">·&nbsp;</span><span class="ch">D</span><span class="ch">a</span><span class="ch">v</span><span class="ch">i</span><span class="ch">d</span></span>
+      </span>
     </h1>
-    <p class="hero-desc reveal">I build games, animations and practical interactive systems — from a UE5 heritage game around the gold Buyao, to BCI-driven cognitive rehabilitation — with the craft of a visual designer.</p>
+    <p class="hero-desc reveal">
+      <span class="en">I build games, animations and practical interactive systems — from a UE5 heritage game around the gold Buyao, to BCI-driven cognitive rehabilitation — with the craft of a visual designer.</span>
+      <span class="zh">我构建游戏美术与实用的交互系统——从围绕金步摇展开的 UE5 文化遗产游戏，到脑机接口驱动的认知康复训练——并以设计师的视角打磨每一个细节。</span>
+    </p>
     <div class="hero-cta reveal">
-      <a class="btn btn-solid" href="#works" data-hover>Explore works ↓</a>
-      <a class="btn btn-ghost" href="mailto:15800345875@163.com" data-hover>15800345875@163.com</a>
+      <a class="btn btn-solid" href="#works" data-hover>
+        <span class="en">Explore works ↓</span><span class="zh">探索作品 ↓</span></a>
+      <a class="btn btn-ghost" href="mailto:210700882@qq.com" data-hover>210700882@qq.com</a>
     </div>
     <div class="hero-stats reveal mono">
-      <span><b>11</b> international &amp; domestic awards</span>
-      <span><b>10+</b> shipped game / film projects</span>
-      <span><b>SDU '26</b> → PolyU IME</span>
+      <span><b>14</b>&nbsp;<span class="en">international &amp; domestic awards</span><span class="zh">项国际与国内奖项</span></span>      <span><b>10+</b>&nbsp;<span class="en">shipped game / film projects</span><span class="zh">已完成游戏·影像项目</span></span>
+      <span><span class="en"><b>PolyU IME '27</b>&nbsp;←&nbsp;<span class="stat-plain">SDU digital media technology '26</span></span><span class="zh"><b>PolyU 创意多媒体互娱 '27</b>&nbsp;←&nbsp;<span class="stat-plain">SDU 数字媒体技术 '26</span></span></span>
     </div>
   </div>
-  <div class="hero-scroll mono" aria-hidden="true">SCROLL<span class="bar"></span></div>
+  <div class="hero-scroll mono" aria-hidden="true">
+    <span class="en">SCROLL</span><span class="zh">滚动</span><span class="bar"></span>
+  </div>
 </section>
 
 <!-- Marquee -->
@@ -67,85 +92,161 @@
 <section class="works section" id="works">
   <div class="section-head reveal">
     <span class="section-no mono">01</span>
-    <h2 class="section-title">Selected Works<span class="cn">作品集</span></h2>
-    <p class="section-sub">Four flagship projects — cultural heritage games, health-tech interactions and social-reflection design.</p>
+    <h2 class="section-title">
+      <span class="en">Selected Works<span class="cn">作品集</span></span>
+      <span class="zh">作品集<span class="cn">SELECTED&nbsp;WORKS</span></span>
+    </h2>
+    <p class="section-sub">
+      <span class="en">Five flagship projects — cultural heritage games, health-tech interactions, digital-twin engineering and social-reflection design.</span>
+      <span class="zh">五个主力项目——文化遗产游戏、健康科技交互、数字孪生工程与社会反思设计。</span>
+    </p>
   </div>
 
   <article class="work reveal" data-parallax="0.06">
     <div class="work-info">
-      <span class="work-no mono">01 / 04</span>
-      <h3 class="work-name">Flowering Tree Golden Step&nbsp;Shake<span class="work-cn">花树形金步摇 · 慕容鲜卑文化游戏</span></h3>
-      <p class="work-desc">Players take on the role of Xibe border-guards in a UE5 experience built around the gold Buyao of the Murong Xianbei — reliving a soldier's childhood memories and garrison duties, so the cultural legacy regains vitality in the modern world.</p>
-      <div class="tags"><span>Unreal Engine 5</span><span>Cultural Heritage</span><span>Narrative Design</span><span>Environment Art</span></div>
+      <span class="work-no mono">01 / 05</span>
+      <h3 class="work-name">
+        <span class="en">Flowering Tree Golden Step&nbsp;Shake<span class="work-cn">花树形金步摇 · 慕容鲜卑文化游戏</span></span>
+        <span class="zh">花树形金步摇<span class="work-cn">Flowering Tree Golden Step Shake · 慕容鲜卑文化游戏</span></span>
+      </h3>
+      <p class="work-desc">
+        <span class="en">Players take on the role of Xibe border-guards in a UE5 experience built around the gold Buyao of the Murong Xianbei — reliving a soldier's childhood memories and garrison duties, so the cultural legacy regains vitality in the modern world.</span>
+        <span class="zh">玩家扮演锡伯族边防士兵，围绕慕容鲜卑的金步摇展开体验式互动——重温士兵与金步摇相关的童年记忆、完成戍边任务，让这个民族世代相传的事迹与金步摇这项文化遗产在当代重焕生机。</span>
+      </p>
+      <div class="tags"><span>Unreal Engine 5</span><span><span class="en">Cultural Heritage</span><span class="zh">文化遗产</span></span><span><span class="en">Narrative Design</span><span class="zh">叙事设计</span></span><span><span class="en">Environment Art</span><span class="zh">场景美术</span></span></div>
+      <div class="work-foot"><a class="work-link mono" href="work.html?id=buoyao" data-hover><span class="en">View project →</span><span class="zh">查看详情 →</span></a></div>
     </div>
-    <figure class="work-media" data-hover><img src="assets/work-buoyao.png" alt="UE5 scene of the Flowering Tree Golden Step Shake project" loading="lazy"></figure>
+    <a class="work-media" href="work.html?id=buoyao" data-hover><img src="assets/work-buoyao.png" alt="UE5 scene of the Flowering Tree Golden Step Shake project" loading="lazy"></a>
   </article>
 
   <article class="work work-flip reveal" data-parallax="0.06">
     <div class="work-info">
-      <span class="work-no mono">02 / 04</span>
-      <h3 class="work-name">Cloudscape&nbsp;Aura<span class="work-cn">天空情感日记 App</span></h3>
-      <p class="work-desc">An emotion-diary app themed around the sky. Rounded cloud forms, low-saturation blues and dynamic cloud motion ease anxiety and evoke calm — paired with VR scenes modelled in Blender for young people seeking a sense of emotional belonging.</p>
-      <div class="tags"><span>App / UI Design</span><span>Blender VR</span><span>Art Therapy</span><span>Interaction</span></div>
+      <span class="work-no mono">02 / 05</span>
+      <h3 class="work-name">
+        <span class="en">Cloudscape&nbsp;Aura<span class="work-cn">天空情感日记 App</span></span>
+        <span class="zh">Cloudscape&nbsp;Aura · 天空情感日记<span class="work-cn">Emotion Diary App</span></span>
+      </h3>
+      <p class="work-desc">
+        <span class="en">An emotion-diary app themed around the sky. Rounded cloud forms, low-saturation blues and dynamic cloud motion ease anxiety and evoke calm — paired with VR scenes modelled in Blender for young people seeking a sense of emotional belonging.</span>
+        <span class="zh">一款以天空为主题的情感日记应用：圆润的云朵形态、低饱和高明度的蓝色调与动态云层运动，共同唤起叙事感与呼吸感，缓解焦虑、唤起平静；结合 Blender 建模的 VR 场景，为不同心境的年轻人创造情感归属的体验。</span>
+      </p>
+      <div class="tags"><span><span class="en">App Design</span><span class="zh">应用设计</span></span><span>Blender VR</span><span><span class="en">Art Therapy</span><span class="zh">艺术疗愈</span></span><span><span class="en">Interaction</span><span class="zh">交互设计</span></span></div>
+      <div class="work-foot"><a class="work-link mono" href="work.html?id=cloudscape" data-hover><span class="en">View project →</span><span class="zh">查看详情 →</span></a></div>
     </div>
-    <figure class="work-media" data-hover><img src="assets/work-cloudscape.png" alt="Cloudscape Aura app UI design" loading="lazy"></figure>
+    <a class="work-media" href="work.html?id=cloudscape" data-hover><img src="assets/work-cloudscape.png" alt="Cloudscape Aura app UI design" loading="lazy"></a>
   </article>
 
   <article class="work reveal" data-parallax="0.06">
     <div class="work-info">
-      <span class="work-no mono">03 / 04</span>
-      <h3 class="work-name">Neuro&nbsp;Flow — BCI Games for ADHD Children<span class="work-cn">脑机接口 × ADHD 儿童干预游戏</span></h3>
-      <p class="work-desc">Three Unity games turn real-time BCI attention signals into interactive logic, giving instant feedback that guides children to adjust their behaviour — bridging clinical treatment and daily rehabilitation with a friendly, efficient intervention.</p>
-      <div class="tags"><span>Unity</span><span>Brain-Computer Interface</span><span>Healthcare</span><span>Game Design</span></div>
+      <span class="work-no mono">03 / 05</span>
+      <h3 class="work-name">
+        <span class="en">Neuro&nbsp;Flow — BCI Games for ADHD Children<span class="work-cn">脑机接口 × ADHD 儿童干预游戏</span></span>
+        <span class="zh">Neuro&nbsp;Flow · 脑机接口 × ADHD 儿童干预游戏<span class="work-cn">BCI Games for ADHD Children</span></span>
+      </h3>
+      <p class="work-desc">
+        <span class="en">Three Unity games turn real-time BCI attention signals into interactive logic, giving instant feedback that guides children to adjust their behaviour — bridging clinical treatment and daily rehabilitation with a friendly, efficient intervention.</span>
+        <span class="zh">三款 Unity 游戏将脑机接口（BCI）实时采集的注意力信号转化为交互逻辑，以即时反馈引导儿童调整自身行为——填补临床治疗与日常康复之间的空白，提供友好而高效的 ADHD 干预方案。</span>
+      </p>
+      <div class="tags"><span>Unity</span><span><span class="en">Brain-Computer Interface</span><span class="zh">脑机接口</span></span><span><span class="en">Healthcare</span><span class="zh">医疗健康</span></span><span><span class="en">Game Design</span><span class="zh">游戏设计</span></span></div>
+      <div class="work-foot"><a class="work-link mono" href="work.html?id=neuroflow" data-hover><span class="en">View project →</span><span class="zh">查看详情 →</span></a></div>
     </div>
-    <figure class="work-media" data-hover><img src="assets/work-neuroflow.jpg" alt="Neuro Flow BCI games for ADHD children" loading="lazy"></figure>
+    <a class="work-media" href="work.html?id=neuroflow" data-hover><img src="assets/work-neuroflow.jpg" alt="Neuro Flow BCI games for ADHD children" loading="lazy"></a>
   </article>
 
   <article class="work work-flip reveal" data-parallax="0.06">
     <div class="work-info">
-      <span class="work-no mono">04 / 04</span>
-      <h3 class="work-name">Vertical Community&nbsp;Dynamics<span class="work-cn">垂直社区 · 互动装置与视觉叙事</span></h3>
-      <p class="work-desc">A physical interactive installation combined with virtual interactive video, reproducing the "elevator silence" and conflicts of vertical neighbourhoods — guiding audiences to face negative relations and reflect through empathy.</p>
-      <div class="tags"><span>Interactive Installation</span><span>Visual Storytelling</span><span>Social Reflection</span></div>
+      <span class="work-no mono">04 / 05</span>
+      <h3 class="work-name">
+        <span class="en">Vertical Community&nbsp;Dynamics<span class="work-cn">垂直社区 · 互动装置与视觉叙事</span></span>
+        <span class="zh">垂直社区 · Vertical Community&nbsp;Dynamics<span class="work-cn">Interactive Installation</span></span>
+      </h3>
+      <p class="work-desc">
+        <span class="en">A physical interactive installation combined with virtual interactive video, reproducing the "elevator silence" and conflicts of vertical neighbourhoods — guiding audiences to face negative relations and reflect through empathy.</span>
+        <span class="zh">将实体互动装置与虚拟互动影像相结合，再现高层邻里间的“电梯沉默”，以及噪音、公共空间争夺等冲突时刻——引导人们直面这些负面关系，借由共情反思现代居住模式中的人际困境。</span>
+      </p>
+      <div class="tags"><span><span class="en">Interactive Installation</span><span class="zh">互动装置</span></span><span><span class="en">Visual Storytelling</span><span class="zh">视觉叙事</span></span><span><span class="en">Social Reflection</span><span class="zh">社会反思</span></span></div>
+      <div class="work-foot"><a class="work-link mono" href="work.html?id=vertical" data-hover><span class="en">View project →</span><span class="zh">查看详情 →</span></a></div>
     </div>
-    <figure class="work-media" data-hover><img src="assets/work-vertical.jpg" alt="Vertical Community Dynamics installation" loading="lazy"></figure>
+    <a class="work-media" href="work.html?id=vertical" data-hover><img src="assets/work-vertical.jpg" alt="Vertical Community Dynamics installation" loading="lazy"></a>
+  </article>
+
+  <article class="work reveal" data-parallax="0.06">
+    <div class="work-info">
+      <span class="work-no mono">05 / 05</span>
+      <h3 class="work-name">
+        <span class="en">Pu-Hu Lake Digital Twin<span class="work-cn">蒲湖数字孪生景区 · 全场景工程实践</span></span>
+        <span class="zh">蒲湖数字孪生景区<span class="work-cn">Pu-Hu Lake Digital Twin · 全场景工程实践</span></span>
+      </h3>
+      <p class="work-desc">
+        <span class="en">A UE5-driven digital twin of the Pu-Hu scenic area (Binzhou, Shandong) — terrain, water, ancient architecture and visitor flow rebuilt with geo data. As team leader of three, I designed the architecture, modelled the scenes and crafted the UI; the project won the national Grand Prize, ranking first in Shandong.</span>
+        <span class="zh">以 UE5 驱动的滨州蒲湖风景区全场景数字孪生：依托地理数据重建地形、水体、古建筑与游线。作为三人团队领队，我负责整体架构设计、场景建模与 UI 设计，项目荣获国家级特等奖及山东省第一名。</span>
+      </p>
+      <div class="tags"><span><span class="en">Digital Twin</span><span class="zh">数字孪生</span></span><span>Unreal Engine 5</span><span><span class="en">Engineering Practice</span><span class="zh">工程实践</span></span></div>
+      <div class="work-foot"><a class="work-link mono" href="work.html?id=puhu" data-hover><span class="en">View project →</span><span class="zh">查看详情 →</span></a></div>
+    </div>
+    <a class="work-media" href="work.html?id=puhu" data-hover><img src="assets/detail/cn/cn-9.jpg" alt="Pu-Hu Lake digital twin project cover" loading="lazy"></a>
   </article>
 
   <!-- More experiments -->
   <div class="section-head section-head-sub reveal">
-    <h2 class="section-title-sm">More Experiments<span class="cn">更多作品</span></h2>
+    <h2 class="section-title-sm">
+      <span class="en">More Experiments<span class="cn">更多作品</span></span>
+      <span class="zh">更多作品<span class="cn">MORE&nbsp;EXPERIMENTS</span></span>
+    </h2>
   </div>
   <div class="grid-more">
-    <figure class="more-card reveal" data-hover>
+    <a class="more-card reveal" href="work.html?id=practice" data-hover>
       <img src="assets/work-practice.png" alt="Practice UE5 cinematic mountain scene" loading="lazy">
-      <figcaption><b>Practice · 修行</b><span>UE5 3D animation short — landscape, choreography &amp; cinematic scripting</span></figcaption>
-    </figure>
-    <figure class="more-card reveal" data-hover>
+      <figcaption><b>Practice · 修行</b>
+        <span class="en">UE5 3D animation short — landscape, choreography &amp; cinematic scripting</span>
+        <span class="zh">UE5 三维动画短片——场景、动作编排与电影化叙事</span>
+      </figcaption>
+    </a>
+    <a class="more-card reveal" href="work.html?id=xwing" data-hover>
       <img src="assets/work-xwing.jpg" alt="X-wing 3D render" loading="lazy">
-      <figcaption><b>X-wing Renders</b><span>Hard-surface modelling &amp; cinematic lighting</span></figcaption>
-    </figure>
-    <figure class="more-card reveal" data-hover>
+      <figcaption><b><span class="en">X-wing Renders</span><span class="zh">X-wing 建模渲染</span></b>
+        <span class="en">Hard-surface modelling &amp; cinematic lighting</span>
+        <span class="zh">硬表面建模与电影级灯光</span>
+      </figcaption>
+    </a>
+    <a class="more-card reveal" href="work.html?id=pomni" data-hover>
       <img src="assets/work-pomni.png" alt="Pomni character 3D render" loading="lazy">
-      <figcaption><b>Pomni · 3D Character</b><span>Stylised character modelling &amp; scene dress-up</span></figcaption>
-    </figure>
-    <figure class="more-card reveal" data-hover>
+      <figcaption><b><span class="en">Pomni · 3D Character</span><span class="zh">Pomni 角色建模</span></b>
+        <span class="en">Stylised character modelling &amp; scene dress-up</span>
+        <span class="zh">风格化角色建模与场景陈设</span>
+      </figcaption>
+    </a>
+    <a class="more-card reveal" href="work.html?id=column" data-hover>
       <img src="assets/work-column.jpg" alt="Doric column architectural restoration render" loading="lazy">
-      <figcaption><b>Doric Column Restoration</b><span>Architectural heritage reconstruction render</span></figcaption>
-    </figure>
-    <figure class="more-card reveal" data-hover>
+      <figcaption><b><span class="en">Doric Column Restoration</span><span class="zh">多利克柱式复原</span></b>
+        <span class="en">Architectural heritage reconstruction render</span>
+        <span class="zh">建筑遗产数字化复原渲染</span>
+      </figcaption>
+    </a>
+    <a class="more-card reveal" href="work.html?id=poster" data-hover>
       <img src="assets/work-poster.png" alt="WWAP whale protection poster design" loading="lazy">
-      <figcaption><b>What Do We See · WWAP</b><span>Poster design for wildlife protection</span></figcaption>
-    </figure>
+      <figcaption><b><span class="en">What Do We See · WWAP</span><span class="zh">What Do We See · WWAP 海报</span></b>
+        <span class="en">Poster design for wildlife protection</span>
+        <span class="zh">野生动物保护主题海报设计</span>
+      </figcaption>
+    </a>
   </div>
 
   <ul class="film-list reveal">
-    <li><span class="mono">A1</span><b>Flames of War · 战火群影</b><span class="film-meta">UE5 multiplayer FPS — narrative, map art, VFX, Control-style mode</span></li>
-    <li><span class="mono">A2</span><b>Mind Isle · 心灵之岛</b><span class="film-meta">Dual-screen cognitive healing system, SDU-NTU AI centre</span></li>
-    <li><span class="mono">A3</span><b>Pu-Hu Lake Digital Twin · 蒲湖数字孪生景区</b><span class="film-meta">Full-scene engineering practice — national Grand Prize project</span></li>
-    <li><span class="mono">A4</span><b>Promise</b><span class="film-meta">Retro-futuristic dystopian horror puzzle — Unity development flow</span></li>
-    <li><span class="mono">A5</span><b>Cyberpunk: Multiverse Madness</b><span class="film-meta">Concept short film — After Effects compositing &amp; editing</span></li>
-    <li><span class="mono">A6</span><b>AIGC · Dali</b><span class="film-meta">AI-generated concept video — pipeline exploration</span></li>
-    <li><span class="mono">A7</span><b>Digital Music &amp; Remix</b><span class="film-meta">Music production &amp; montage — Cubase 12 / Premiere</span></li>
+    <li><span class="mono">A1</span><a class="cover-link" href="work.html?id=flames" aria-label="Flames of War"></a><b><span class="en">Flames of War · 战火群影</span><span class="zh">战火群影 · Flames of War</span></b>
+      <span class="film-meta"><span class="en">UE5 multiplayer FPS — narrative, map art, VFX, Control-style mode</span><span class="zh">UE5 多人 FPS——叙事、地图美术、视效与 Control 风格玩法</span></span></li>
+    <li><span class="mono">A2</span><a class="cover-link" href="work.html?id=mindisle" aria-label="Mind Isle"></a><b><span class="en">Mind Isle · 心灵之岛</span><span class="zh">心灵之岛 · Mind Isle</span></b>
+      <span class="film-meta"><span class="en">Dual-screen cognitive healing system, SDU-NTU AI centre</span><span class="zh">双屏认知疗愈系统——山大-南洋理工 AI 联合研究院</span></span></li>
+    <li><span class="mono">A3</span><a class="cover-link" href="work.html?id=promise" aria-label="Promise"></a><b>Promise</b>
+      <span class="film-meta"><span class="en">Retro-futuristic dystopian horror puzzle — Unity development flow</span><span class="zh">复古未来主义反乌托邦恐怖解谜——Unity 全流程开发</span></span></li>
+    <li><span class="mono">A4</span><a class="cover-link" href="work.html?id=cyberpunk" aria-label="Cyberpunk"></a><b><span class="en">Cyberpunk: Multiverse Madness</span><span class="zh">赛博朋克：疯狂多元宇宙</span></b>
+      <span class="film-meta"><span class="en">Concept short film — After Effects compositing &amp; editing</span><span class="zh">概念短片——After Effects 合成与剪辑</span></span></li>
+    <li><span class="mono">A5</span><a class="cover-link" href="work.html?id=aigc" aria-label="AIGC Dali"></a><b>AIGC · Dali</b>
+      <span class="film-meta"><span class="en">AI-generated concept video — pipeline exploration</span><span class="zh">AI 生成概念视频——工作流探索</span></span></li>
+    <li><span class="mono">A6</span><a class="cover-link" href="work.html?id=music" aria-label="Digital Music"></a><b><span class="en">Digital Music &amp; Remix</span><span class="zh">数字音乐制作与混剪</span></b>
+      <span class="film-meta"><span class="en">Music production &amp; montage — Cubase 12 / Premiere</span><span class="zh">音乐制作与混剪剪辑——Cubase 12 / Premiere</span></span></li>
+    <li><span class="mono">A7</span><a class="cover-link" href="work.html?id=sheyou" aria-label="Roommates"></a><b><span class="en">Roommates · 舍·友</span><span class="zh">舍·友 · Roommates</span></b>
+      <span class="film-meta"><span class="en">Creative short drama — directing &amp; editing, 1080p</span><span class="zh">创意短剧——导演与剪辑制作，1080p</span></span></li>
   </ul>
 </section>
 
@@ -153,18 +254,56 @@
 <section class="exp section" id="experience">
   <div class="section-head reveal">
     <span class="section-no mono">02</span>
-    <h2 class="section-title">Experience<span class="cn">经历</span></h2>
-    <p class="section-sub">Research labs, media production and visual design — where technology meets storytelling.</p>
+    <h2 class="section-title">
+      <span class="en">Experience<span class="cn">经历</span></span>
+      <span class="zh">经历<span class="cn">EXPERIENCE</span></span>
+    </h2>
+    <p class="section-sub">
+      <span class="en">Research labs, media production and visual design — where technology meets storytelling.</span>
+      <span class="zh">研究机构、影像制作与视觉设计——技术与叙事交汇之处。</span>
+    </p>
   </div>
   <ol class="timeline">
-    <li class="reveal"><span class="t-year mono">2026 →</span><div class="t-body"><h3>The Hong Kong Polytechnic University</h3><p>Innovative Multimedia Entertainment (IME) — postgraduate studies.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2025 →</span><div class="t-body"><h3>Joint SDU-NTU Centre for Artificial Intelligence Research</h3><p>Researcher / Developer — cognitive-impairment rehabilitation training system: three Unity tasks, five cognitive functions, real BCI data driving gameplay.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2022–26</span><div class="t-body"><h3>Shandong University · Digital Media Technology</h3><p>Undergraduate engineering — art, code and interaction.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2024</span><div class="t-body"><h3>Precision Medicine Center for Single-Molecule Diagnostics, Chongqing</h3><p>Research Assistant — facial-recognition experiments, literature and data support.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2024</span><div class="t-body"><h3>Bijin Art Museum, Chongqing</h3><p>Exhibition Curator — 75th-anniversary calligraphy &amp; painting exhibition: selection, expert review, catalog design and venue setup.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2023</span><div class="t-body"><h3>Discipline Inspection Commission of Yubei District, Chongqing</h3><p>Publicity Designer — anti-crime educational film “Belated Regret”, PS editing, infographics for official media.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2023</span><div class="t-body"><h3>Shanruan Smart Cloud Technology, Jinan</h3><p>Visual Designer — digital cultural innovation, e-sports and smart robotics; UI &amp; promotional content.</p></div></li>
-    <li class="reveal"><span class="t-year mono">2022 →</span><div class="t-body"><h3>Shandong University Student Online · Visual Design Dept.</h3><p>Visual Designer &amp; Illustrator — event visuals, murals, campus-wide campaigns; 2 patents &amp; 6 IP submissions on the Cloud Public Welfare Platform.</p></div></li>
+    <li class="reveal"><span class="t-year mono">2027 →</span>
+      <div class="t-body">
+        <h3><span class="en">The Hong Kong Polytechnic University</span><span class="zh">香港理工大学</span></h3>
+        <p><span class="en">Innovative Multimedia Entertainment (IME) — postgraduate studies.</span><span class="zh">创意多媒体互娱（IME）——研究生在读。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2025 →</span>
+      <div class="t-body">
+        <h3><span class="en">Joint SDU-NTU Centre for Artificial Intelligence Research</span><span class="zh">山东大学-南洋理工大学人工智能国际联合研究院</span></h3>
+        <p><span class="en">Researcher / Developer — cognitive-impairment rehabilitation training system: three Unity tasks, five cognitive functions, real BCI data driving gameplay.</span><span class="zh">研究员 / 开发者——认知障碍康复训练系统：三款 Unity 训练任务、五项认知训练功能，真实 BCI 数据驱动游戏玩法。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2022–26</span>
+      <div class="t-body">
+        <h3><span class="en">Shandong University · Digital Media Technology</span><span class="zh">山东大学 · 数字媒体技术</span></h3>
+        <p><span class="en">Undergraduate engineering — art, code and interaction.</span><span class="zh">本科工程学习——艺术、代码与交互。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2024</span>
+      <div class="t-body">
+        <h3><span class="en">Precision Medicine Center for Single-Molecule Diagnostics, Chongqing</span><span class="zh">重庆精准医学单分子诊断中心</span></h3>
+        <p><span class="en">Research Assistant — facial-recognition experiments, literature and data support.</span><span class="zh">研究助理——人脸识别技术实验，文献调研与数据整理支持。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2024</span>
+      <div class="t-body">
+        <h3><span class="en">Bijin Art Museum, Chongqing</span><span class="zh">璧山美术馆</span></h3>
+        <p><span class="en">Exhibition Curator — 75th-anniversary calligraphy &amp; painting exhibition: selection, expert review, catalog design and venue setup.</span><span class="zh">展览策展——建国 75 周年书画展：作品征集与初评、专家评审、画册设计与场地布置。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2023</span>
+      <div class="t-body">
+        <h3><span class="en">Discipline Inspection Commission of Yubei District, Chongqing</span><span class="zh">重庆市渝北区纪委监委</span></h3>
+        <p><span class="en">Publicity Designer — anti-crime educational film “Belated Regret”, PS editing, infographics for official media.</span><span class="zh">宣传设计——普法教育片《迟来的悔悟》、Photoshop 剪辑与信息图设计，官方新媒体发布。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2023</span>
+      <div class="t-body">
+        <h3><span class="en">Shanruan Smart Cloud Technology, Jinan</span><span class="zh">山东山软智慧云科技</span></h3>
+        <p><span class="en">Visual Designer — digital cultural innovation, e-sports and smart robotics; UI &amp; promotional content.</span><span class="zh">视觉设计师——数字文创、电竞与智能机器人方向；平台与新媒体的 UI 与宣传内容。</span></p>
+      </div></li>
+    <li class="reveal"><span class="t-year mono">2022 →</span>
+      <div class="t-body">
+        <h3><span class="en">Shandong University Student Online · Visual Design Dept.</span><span class="zh">山东大学学生在线 · 视觉设计部</span></h3>
+        <p><span class="en">Visual Designer &amp; Illustrator — event visuals, murals, campus-wide campaigns; 2 patents &amp; 6 IP submissions on the Cloud Public Welfare Platform.</span><span class="zh">视觉设计师与插画师——迎新、培训、实习等校园活动视觉与墙绘；云公益平台参与完成 2 项专利与 6 项知识产权申报。</span></p>
+      </div></li>
   </ol>
 </section>
 
@@ -172,21 +311,30 @@
 <section class="awards section" id="awards">
   <div class="section-head reveal">
     <span class="section-no mono">03</span>
-    <h2 class="section-title">Awards<span class="cn">奖项</span></h2>
-    <p class="section-sub">11 honours across international design awards and national engineering competitions.</p>
+    <h2 class="section-title">
+      <span class="en">Awards<span class="cn">奖项</span></span>
+      <span class="zh">奖项<span class="cn">AWARDS</span></span>
+    </h2>
+    <p class="section-sub">
+      <span class="en">14 honours across international design awards and national engineering competitions.</span>
+      <span class="zh">14 项荣誉，覆盖国际设计奖项与国家级工程竞赛。</span>
+    </p>
   </div>
   <ul class="award-list">
-    <li class="reveal" data-hover><span class="a-date mono">2025.11</span><span class="a-name">Silver Award</span><span class="a-org">International Innovation Art &amp; Design Award</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.11</span><span class="a-name">Bronze Award</span><span class="a-org">International Innovation Art &amp; Design Award</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.11</span><span class="a-name">Third Prize</span><span class="a-org">Eastern Aesthetics Art &amp; Design Works Collection</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.10</span><span class="a-name">Excellence Award</span><span class="a-org">Asia Trans-A Design Innovation Award</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.10</span><span class="a-name">Bronze Award</span><span class="a-org">Asia Trans-A Design Innovation Award</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.08</span><span class="a-name">Grand Prize</span><span class="a-org">National Undergraduate Engineering Practice &amp; Innovation Ability Competition</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.07</span><span class="a-name">Second Prize</span><span class="a-org">China International College Students’ Innovation Competition</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.04</span><span class="a-name">Silver Award</span><span class="a-org">UK-IAAD Design Award</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.03</span><span class="a-name">First Place</span><span class="a-org">China College Student Engineering Practice &amp; Innovation Competition</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2025.03</span><span class="a-name">Bronze Award</span><span class="a-org">GCROSS Creativity Award</span></li>
-    <li class="reveal" data-hover><span class="a-date mono">2024.12</span><span class="a-name">First Prize</span><span class="a-org">Shandong University Engineering Practice &amp; Innovation Competition</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2026.06</span><span class="a-name"><span class="en">Outstanding Graduation Thesis (Design)</span><span class="zh">优秀毕业论文（设计）</span></span><span class="a-org">Shandong University</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2026.03</span><span class="a-name"><span class="en">Outstanding Graduate · Class of 2026</span><span class="zh">优秀毕业生 · 2026 届</span></span><span class="a-org">Shandong University</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.11</span><span class="a-name"><span class="en">Silver Award</span><span class="zh">银奖</span></span><span class="a-org">International Innovation Art &amp; Design Award</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.11</span><span class="a-name"><span class="en">Bronze Award</span><span class="zh">铜奖</span></span><span class="a-org">International Innovation Art &amp; Design Award</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.11</span><span class="a-name"><span class="en">Third Prize</span><span class="zh">三等奖</span></span><span class="a-org">Eastern Aesthetics Art &amp; Design Works Collection</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025</span><span class="a-name"><span class="en">Gold Award</span><span class="zh">金奖</span></span><span class="a-org">The 11th Bauhaus Award International Design Competition</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.10</span><span class="a-name"><span class="en">Excellence Award</span><span class="zh">优秀奖</span></span><span class="a-org">Asia Trans-A Design Innovation Award</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.10</span><span class="a-name"><span class="en">Bronze Award</span><span class="zh">铜奖</span></span><span class="a-org">Asia Trans-A Design Innovation Award</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.08</span><span class="a-name"><span class="en">Grand Prize</span><span class="zh">特等奖</span></span><span class="a-org">National Undergraduate Engineering Practice &amp; Innovation Ability Competition</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.07</span><span class="a-name"><span class="en">Second Prize</span><span class="zh">二等奖</span></span><span class="a-org">China International College Students’ Innovation Competition</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.04</span><span class="a-name"><span class="en">Silver Award</span><span class="zh">银奖</span></span><span class="a-org">UK-IAAD Design Award</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.03</span><span class="a-name"><span class="en">First Place</span><span class="zh">第一名</span></span><span class="a-org">China College Student Engineering Practice &amp; Innovation Competition</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2025.03</span><span class="a-name"><span class="en">Bronze Award</span><span class="zh">铜奖</span></span><span class="a-org">GCROSS Creativity Award</span></li>
+    <li class="reveal" data-hover><span class="a-date mono">2024.12</span><span class="a-name"><span class="en">First Prize</span><span class="zh">一等奖</span></span><span class="a-org">Shandong University Engineering Practice &amp; Innovation Competition</span></li>
   </ul>
 </section>
 
@@ -194,16 +342,28 @@
 <section class="life section" id="life">
   <div class="section-head reveal">
     <span class="section-no mono">04</span>
-    <h2 class="section-title">Personal Life<span class="cn">个人生活</span></h2>
-    <p class="section-sub">Behind the screen — headsets, cameras, museums and competition floors.</p>
+    <h2 class="section-title">
+      <span class="en">Personal Life<span class="cn">个人生活</span></span>
+      <span class="zh">个人生活<span class="cn">PERSONAL&nbsp;LIFE</span></span>
+    </h2>
+    <p class="section-sub">
+      <span class="en">Behind the screen — headsets, cameras, museums and competition floors.</span>
+      <span class="zh">屏幕之外——头显、相机、美术馆与竞赛赛场。</span>
+    </p>
   </div>
   <div class="life-grid">
-    <figure class="life-card tall reveal" data-hover><img src="assets/life-vr.jpg" alt="Wearing a Meta Quest headset in front of a mirror" loading="lazy"><figcaption class="mono">IN THE HEADSET — QUEST TESTING</figcaption></figure>
-    <figure class="life-card reveal" data-hover><img src="assets/life-crew.jpg" alt="Production crew with cameras in a studio" loading="lazy"><figcaption class="mono">ON SET — PRODUCTION CREW</figcaption></figure>
-    <figure class="life-card reveal" data-hover><img src="assets/life-museum.jpg" alt="At an art museum exhibition" loading="lazy"><figcaption class="mono">AT THE MUSEUM</figcaption></figure>
-    <figure class="life-card reveal" data-hover><img src="assets/life-talk.jpg" alt="Giving a talk on stage" loading="lazy"><figcaption class="mono">ON STAGE</figcaption></figure>
-    <figure class="life-card reveal" data-hover><img src="assets/life-glove.jpg" alt="Wearing motion-capture data gloves" loading="lazy"><figcaption class="mono">MOCAP GLOVES — LAB NOTES</figcaption></figure>
-    <figure class="life-card wide reveal" data-hover><img src="assets/life-contest.jpg" alt="Team with Shandong University flag at the 2025 national engineering competition" loading="lazy"><figcaption class="mono">2025 NATIONAL ENGINEERING PRACTICE COMPETITION</figcaption></figure>
+    <figure class="life-card tall reveal" data-hover><img src="assets/life-vr.jpg" alt="Wearing a Meta Quest headset in front of a mirror" loading="lazy">
+      <figcaption class="mono"><span class="en">IN THE HEADSET — QUEST TESTING</span><span class="zh">头显之内 — QUEST 测试</span></figcaption></figure>
+    <figure class="life-card reveal" data-hover><img src="assets/life-crew.jpg" alt="Production crew with cameras in a studio" loading="lazy">
+      <figcaption class="mono"><span class="en">ON SET — PRODUCTION CREW</span><span class="zh">摄制现场 — 工作团队</span></figcaption></figure>
+    <figure class="life-card reveal" data-hover><img src="assets/life-museum.jpg" alt="At an art museum exhibition" loading="lazy">
+      <figcaption class="mono"><span class="en">AT THE MUSEUM</span><span class="zh">美术馆</span></figcaption></figure>
+    <figure class="life-card reveal" data-hover><img src="assets/life-talk.jpg" alt="Giving a talk on stage" loading="lazy">
+      <figcaption class="mono"><span class="en">ON STAGE</span><span class="zh">演讲台上</span></figcaption></figure>
+    <figure class="life-card reveal" data-hover><img src="assets/life-glove.jpg" alt="Wearing motion-capture data gloves" loading="lazy">
+      <figcaption class="mono"><span class="en">MOCAP GLOVES — LAB NOTES</span><span class="zh">动捕手套 — 实验记录</span></figcaption></figure>
+    <figure class="life-card wide reveal" data-hover><img src="assets/life-contest.jpg" alt="Team with Shandong University flag at the 2025 national engineering competition" loading="lazy">
+      <figcaption class="mono"><span class="en">2025 NATIONAL ENGINEERING PRACTICE COMPETITION</span><span class="zh">2025 全国大学生工程实践与创新大赛</span></figcaption></figure>
   </div>
 </section>
 
@@ -211,34 +371,43 @@
 <footer class="footer section" id="contact">
   <div class="section-head reveal">
     <span class="section-no mono">05</span>
-    <h2 class="section-title">Contact<span class="cn">联系</span></h2>
+    <h2 class="section-title">
+      <span class="en">Contact<span class="cn">联系</span></span>
+      <span class="zh">联系<span class="cn">CONTACT</span></span>
+    </h2>
   </div>
-  <p class="footer-cta reveal">Have an idea worth building?<br><a href="mailto:15800345875@163.com" class="footer-mail" data-hover>Let’s talk →</a></p>
+  <p class="footer-cta reveal">
+    <span class="en">Have an idea worth building?<br><a href="mailto:210700882@qq.com" class="footer-mail" data-hover>Let’s talk →</a></span>
+    <span class="zh">有个值得一起做的想法？<br><a href="mailto:210700882@qq.com" class="footer-mail" data-hover>聊聊 →</a></span>
+  </p>
 
   <div class="profile reveal">
-    <p class="profile-label mono">Personal Profile</p>
+    <p class="profile-label mono"><span class="en">Personal Profile</span><span class="zh">个人简介 Personal Profile</span></p>
     <div class="profile-grid">
       <div class="profile-info mono">
         <p>DAI Yu - David</p>
-        <p><a href="mailto:15800345875@163.com" data-hover>15800345875@163.com</a></p>
-        <p>+86 15800345875</p>
+        <p><a href="mailto:210700882@qq.com" data-hover>210700882@qq.com</a></p>
+        <p>+86 15803045875</p>
         <p>+852 69564095</p>
-        <p>The Hong Kong Polytechnic University (PolyU) Innovative Multimedia Entertainment (IME)</p>
-        <p>ShanDong University(SDU) Digital Media Technology</p>
+        <p><span class="en">The Hong Kong Polytechnic University (PolyU) Innovative Multimedia Entertainment (IME)</span><span class="zh">香港理工大学（PolyU）创意多媒体互娱（IME）</span></p>
+        <p><span class="en">ShanDong University(SDU) Digital Media Technology</span><span class="zh">山东大学（SDU）数字媒体技术</span></p>
       </div>
       <div class="profile-bio">
-        <p>With expertise in Unity/UE5 game development, visual design and video synthesis, I’ve created diverse games, animations and practical solutions like cognitive impairment rehabilitation systems or digital twin paradigm for scenic spots. Proficient in design/development tools, honored with international/domestic awards, I bring comprehensive capabilities to turn creative concepts into impactful, purpose-driven works.</p>
-        <p>For me, design is the intersection of art, storytelling and technology—nurtured by childhood fascination with RPG games’ boundless imagination and visionary works exploring humanity’s bond with tech. It’s never just about aesthetics; it’s a medium to address real social challenges, weaving meaningful narratives into experiences that balance artistic depth and relevance.</p>
+        <p class="en">With expertise in Unity/UE5 game development, visual design and video synthesis, I’ve created diverse games, animations and practical solutions like cognitive impairment rehabilitation systems or digital twin paradigm for scenic spots. Proficient in design/development tools, honored with international/domestic awards, I bring comprehensive capabilities to turn creative concepts into impactful, purpose-driven works.</p>
+        <p class="zh">凭借 Unity/UE5 游戏开发、视觉设计与视频合成的综合能力，我创作了形式多样的游戏、动画与实用解决方案——如认知障碍康复训练系统、景区数字孪生范式等。熟练掌握设计与开发工具，屡获国际及国内奖项，能够将创意构想转化为有影响力、有目标的作品。</p>
+        <p class="en">For me, design is the intersection of art, storytelling and technology—nurtured by childhood fascination with RPG games’ boundless imagination and visionary works exploring humanity’s bond with tech. It’s never just about aesthetics; it’s a medium to address real social challenges, weaving meaningful narratives into experiences that balance artistic depth and relevance.</p>
+        <p class="zh">对我而言，设计是艺术、叙事与技术的交汇——源于童年对 RPG 游戏无边想象力的着迷，以及那些探索人类与技术关系的先锋作品。设计从来不只是美学，更是回应真实社会议题的媒介：将有意义的叙事编织进体验之中，在艺术深度与现实关照之间取得平衡。</p>
       </div>
     </div>
   </div>
 
   <div class="footer-bottom mono">
-    <span>© 2026 DAI YU — designed &amp; coded by myself</span>
-    <a href="#top" data-hover>Back to top ↑</a>
+    <span><span class="en">© DAI YU David — 2027</span><span class="zh">© 代燏 DAI YU David — 2027</span></span>
+    <a href="#top" data-hover><span class="en">Back to top ↑</span><span class="zh">回到顶部 ↑</span></a>
   </div>
 </footer>
 
+<script src="lightbox.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

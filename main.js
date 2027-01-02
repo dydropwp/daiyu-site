@@ -3,6 +3,22 @@
   "use strict";
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* ---------- language toggle ---------- */
+  var rootEl = document.documentElement;
+  var TITLES = {
+    en: "DAI YU — Game Developer × Visual Designer",
+    zh: "戴燏 David — 游戏开发 × 视觉设计"
+  };
+  var langToggle = document.getElementById("langToggle");
+  if (langToggle) {
+    langToggle.addEventListener("click", function () {
+      var zh = rootEl.classList.toggle("lang-zh");
+      rootEl.lang = zh ? "zh" : "en";
+      document.title = zh ? TITLES.zh : TITLES.en;
+      try { localStorage.setItem("site-lang", zh ? "zh" : "en"); } catch (e) {}
+    });
+  }
+
   /* ---------- loader ---------- */
   var loader = document.getElementById("loader");
   var count = document.getElementById("loaderCount");
@@ -134,4 +150,13 @@
   /* ---------- scroll listener ---------- */
   addEventListener("scroll", updateProgress, { passive: true });
   updateProgress();
+
+  /* ---------- lightbox on Personal Life images ---------- */
+  var lifeImgs = Array.prototype.slice.call(document.querySelectorAll(".life-card img"));
+  if (lifeImgs.length && window.Lightbox) {
+    var lifeSrcs = lifeImgs.map(function (im) { return im.getAttribute("src"); });
+    lifeImgs.forEach(function (im, i) {
+      im.addEventListener("click", function () { window.Lightbox.open(lifeSrcs, i); });
+    });
+  }
 })();
