@@ -1,0 +1,22 @@
+# ================================================
+#  DAI YU site — .gitignore
+#  Large original videos are served via GitHub Releases
+#  (https://github.com/dydropwp/daiyu-site/releases/tag/v1)
+#  and must NOT be committed to the repo.
+# ================================================
+
+# original large source videos (any folder / any mp4 here)
+assets/videos/raw/
+assets/videos/*.mp4
+
+# ...except cloudscape.mp4 (17MB original, served directly by the site)
+!assets/videos/cloudscape.mp4
+
+# local-preview webm fallbacks (not needed online)
+assets/videos/*.webm
+
+# temporary / preview helper files
+_*.html
+*.tmp
+Thumbs.db
+.DS_Store
